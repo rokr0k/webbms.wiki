@@ -1,1 +1,1 @@
-<img src="https://cdn.discordapp.com/attachments/794556029555703832/919232374389211166/Screen_Shot_2021-12-11_at_11.18.05_PM.png" width="700px">
+![https://cdn.discordapp.com/attachments/794556029555703832/919232374389211166/Screen_Shot_2021-12-11_at_11.18.05_PM.png](https://cdn.discordapp.com/attachments/794556029555703832/919232374389211166/Screen_Shot_2021-12-11_at_11.18.05_PM.png)
